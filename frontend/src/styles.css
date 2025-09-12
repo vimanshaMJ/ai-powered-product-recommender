@@ -2,7 +2,8 @@
   --bg: #e2e7ff;
   --fg: #212529;
   --muted: #6c757d;
-  --accent: #8b46e5e0; /* Indigo */
+  --accent: #8b46e5e0;
+  /* Indigo */
   --accent-hover: #7a38ca;
   --card-bg: #ffffff;
   --border: #e5e7eb;
@@ -73,11 +74,14 @@ nav a.primary:hover {
   box-shadow: var(--shadow);
   padding: 16px;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
+  height: 80%;
+
 }
 
 .card:hover {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
+
 .card h3 {
   margin-top: 0;
   margin-bottom: 8px;
@@ -86,12 +90,13 @@ nav a.primary:hover {
 
 
 .badge {
-  background: #d1fae5;
-  color: #065f46;
-  padding: 2px 8px;
-  border-radius: 999px;
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 4px 8px;
+  border-radius: var(--radius);
   font-size: 12px;
-  margin-left: 6px;
+  margin-bottom: 12px;
 }
 
 .button {
@@ -139,7 +144,9 @@ nav a.primary:hover {
   background: #fecaca;
 }
 
-.input, select, textarea {
+.input,
+select,
+textarea {
   width: 100%;
   padding: 8px 10px;
   border-radius: var(--radius);
@@ -150,10 +157,12 @@ nav a.primary:hover {
   box-shadow: var(--shadow);
   transition: border-color 0.2s, box-shadow 0.2s;
   font-family: 'Inter', sans-serif;
-  
+
 }
 
-.input:focus, select:focus, textarea:focus {
+.input:focus,
+select:focus,
+textarea:focus {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
@@ -172,6 +181,8 @@ nav a.primary:hover {
   border-radius: 999px;
   font-size: 12px;
   color: var(--muted);
+  display: inline-block;
+  margin: 4px 4px 0 0;
 }
 
 .label {
@@ -190,24 +201,40 @@ nav a.primary:hover {
 }
 
 @media screen and (max-width: 520px) {
-  .button{
-    width: 100%;
+  .card {
+    height: auto;
+    padding: 16px;
   }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .button {
+    width: 100%;
+    margin: 0;
+  }
+
   .row {
     flex-direction: column;
   }
+
   nav a {
     margin-left: 8px;
     font-size: 0.9rem;
   }
+
   .topbar {
     flex-direction: column;
     align-items: flex-start;
   }
+
   .brand {
     margin-bottom: 12px;
   }
+
   .grid {
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    grid-template-columns: 1fr;
   }
 }
