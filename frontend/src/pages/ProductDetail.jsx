@@ -34,7 +34,7 @@ export default function ProductDetail() {
       <h2>
         {product.name} {product.is_eco ? <span className="badge">Eco</span> : null}
       </h2>
-      <div style={{ color: '#bcd' }}>${product.price} • {product.category}</div>
+      <div style={{ color: 'rgba(140, 136, 211, 1)' }}>${product.price} • {product.category}</div>
       <p>{product.description}</p>
       <div className="row">
         <button className="button primary" onClick={() => toggleWishlist(product.id)}>
@@ -49,7 +49,7 @@ export default function ProductDetail() {
         {recs.map(r => (
           <div key={r.id} className="card">
             <strong>{r.name}</strong> {r.is_eco ? <span className="badge">Eco</span> : null}
-            <div style={{ color: '#bcd' }}>${r.price} • {r.category}</div>
+            <div style={{ color: 'rgba(140, 136, 211, 1)' }}>${r.price} • {r.category}</div>
             <div style={{ fontSize: 12, color: '#9fb0be', margin: '6px 0' }}>{r.tags}</div>
             <Link to={`/product/${r.id}`} className="button">View</Link>
           </div>

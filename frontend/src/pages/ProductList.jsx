@@ -12,7 +12,7 @@ export default function ProductList() {
     setItems(res);
   }
 
-  useEffect(() => { load(); }, []); // initial
+  useEffect(() => { load(); }, []);
   useEffect(() => { const t = setTimeout(load, 300); return () => clearTimeout(t); }, [q, category]);
 
   const categories = Array.from(new Set(items.map(p => p.category)));
